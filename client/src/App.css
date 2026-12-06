@@ -1,0 +1,11 @@
+/* Custom utility styles for Sahulat (Tailwind CSS v4 is configured in index.css) */
+
+.app-container {
+  min-height: 100vh;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

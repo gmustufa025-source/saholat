@@ -1,0 +1,1 @@
+﻿import React from "react"; import { Link } from "react-router-dom"; export default function ProviderDashboard() { return (<div style={{ padding: 24 }}><h1>Provider Dashboard</h1><Link to="/provider/apply">Provider Apply</Link></div>); }
